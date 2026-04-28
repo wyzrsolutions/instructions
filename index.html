@@ -98,9 +98,26 @@ git push origin main</pre>
 <button id="copyBtn" onclick="copyPrompt()">Kopiera</button>
 
 <script>
+  const VISIBLE_PROMPT = `Bygg en Kahoot-liknande quiz-app för matte
+
+Jag vill bygga en webb-app som fungerar som Kahoot, fast specifikt för matematikundervisning. Appen ska vara byggd med Next.js, Supabase (med realtid) och Tailwind CSS. Ingen inloggning ska krävas — allt ska fungera utan autentisering.
+
+Vad appen ska göra
+
+Startsidan ska ha två stora knappar: "Skapa Quiz" och "Gå med i Quiz".
+
+När man går med i ett quiz skriver man in en 4-siffrig kod och ett smeknamn. Sedan väntar man i ett väntrum tills hosten startar. Frågorna visas en i taget med en nedräkningstimer, och man svarar genom att trycka på stora färgglada knappar. Efter varje fråga ser man en resultattavla.
+
+När man skapar ett quiz kan man antingen välja ett färdigt template eller bygga ett eget. Man lägger till frågor med 2–4 svarsalternativ, markerar rätt svar och sätter en tidsgräns per fråga. När quizet sparas genereras en unik 4-siffrig kod. Som host ser man vilka som anslutit, kan starta quizet och stega igenom frågorna manuellt.
+
+------------
+
+Jag har redan en färdig app som heter "demo" som ligger lokalt på datorn under ~/github-repos/demo. Kopiera hela den mappen till en ny mapp i samma katalog och kalla den "matte-kahoot-[datum]" (använd dagens datum). Kopiera exakt alla filer som de är — ändra ingenting i koden.
+
+När du är klar, svara bara: "Jag har nu skapat alla nödvändiga lokala dokument. Skicka GitHub-url så skriver jag bash du kan köra i terminalen för att pusha koden dit."`;
+
   function copyPrompt() {
-    const text = document.body.innerText.replace('Kopiera', '').trim()
-    navigator.clipboard.writeText(text).then(() => {
+    navigator.clipboard.writeText(VISIBLE_PROMPT).then(() => {
       const btn = document.getElementById('copyBtn')
       btn.textContent = 'Kopierad'
       setTimeout(() => btn.textContent = 'Kopiera', 2000)
