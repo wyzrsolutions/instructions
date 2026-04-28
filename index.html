@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matte Kahoot — AI Prompt</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f0f8ff;
+      color: #1e3a5f;
+      padding: 40px 20px 80px;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #0ea5e9;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      color: #64748b;
+      font-size: 1rem;
+    }
+
+    .section {
+      background: white;
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(14, 165, 233, 0.08);
+      border: 1px solid #e0f2fe;
+    }
+
+    .section-label {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0284c7;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .section h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #0c4a6e;
+      margin-bottom: 12px;
+    }
+
+    .section p {
+      color: #475569;
+      margin-bottom: 10px;
+      font-size: 0.97rem;
+    }
+
+    .section p:last-child {
+      margin-bottom: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: #e0f2fe;
+      color: #0284c7;
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 700;
+      border-radius: 0;
+    }
+
+    th:first-child { border-radius: 10px 0 0 0; }
+    th:last-child  { border-radius: 0 10px 0 0; }
+
+    td {
+      padding: 9px 14px;
+      border-bottom: 1px solid #f0f9ff;
+      color: #334155;
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #f8fbff; }
+
+    code {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      font-size: 0.88em;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #dcfce7;
+      color: #15803d;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .tag.realtime {
+      background: #fef3c7;
+      color: #b45309;
+    }
+
+    .terminal {
+      background: #0f172a;
+      color: #7dd3fc;
+      border-radius: 14px;
+      padding: 20px 24px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      font-size: 0.88rem;
+      margin-top: 12px;
+      line-height: 1.8;
+    }
+
+    .terminal .comment { color: #475569; }
+
+    .copy-btn {
+      display: block;
+      width: 100%;
+      margin-top: 40px;
+      padding: 18px;
+      background: #0ea5e9;
+      color: white;
+      font-size: 1rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 16px;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+      transition: background 0.15s;
+    }
+
+    .copy-btn:hover {
+      background: #0284c7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🧮 Matte Kahoot</h1>
+      <p>AI-prompt som byggde appen — steg för steg</p>
+    </div>
+
+    <!-- Del 1: Vad appen ska vara -->
+    <div class="section">
+      <span class="section-label">Del 1</span>
+      <h2>Vad appen ska vara</h2>
+      <p>Bygg en webb-app som fungerar som Kahoot, fast specifikt för matematikundervisning. Appen ska vara byggd med Next.js, Supabase (med realtid) och Tailwind CSS. Ingen inloggning ska krävas — allt ska fungera utan autentisering.</p>
+      <p>Startsidan ska ha två stora knappar: <strong>"Skapa Quiz"</strong> och <strong>"Gå med i Quiz"</strong>.</p>
+      <p>När man går med i ett quiz skriver man in en 4-siffrig kod och ett smeknamn. Man väntar i ett väntrum tills hosten startar, frågorna visas med nedräkningstimer och man svarar via stora färgglada knappar. Efter varje fråga visas en resultattavla.</p>
+      <p>När man skapar ett quiz kan man välja ett färdigt template eller bygga ett eget. Man lägger till frågor med 2–4 svarsalternativ, markerar rätt svar och sätter tidsgräns per fråga. När quizet sparas genereras en unik 4-siffrig kod. Som host ser man vilka som anslutit, kan starta quizet och stega igenom frågorna manuellt.</p>
+    </div>
+
+    <!-- Del 2: Templates -->
+    <div class="section">
+      <span class="section-label">Del 2</span>
+      <h2>Färdiga quiz-templates</h2>
+      <p>Skapa tre färdiga algebra-templates med 10 frågor vardera. De ska gå från lättare till svårare:</p>
+      <p><strong>Algebra 1</strong> — enkla ekvationer som <code>17 + x = 32</code> och <code>3x = 21</code></p>
+      <p><strong>Algebra 2</strong> — förenkling och parenteser, t.ex. <code>2x + 0,5x − 13y + 6y + 12 + 32</code></p>
+      <p><strong>Algebra 3</strong> — ekvationssystem, t.ex. <code>x + 2y = 2</code> och <code>2x + 4y = 16</code></p>
+    </div>
+
+    <!-- Del 3: Supabase-tabeller -->
+    <div class="section">
+      <span class="section-label">Del 3</span>
+      <h2>Supabase-tabeller</h2>
+      <p>Skapa följande tabeller. Alla ska ha RLS aktiverat med öppna policies. Tabeller markerade med <span class="tag realtime">Realtime</span> ska vara aktiverade för Supabase Realtime.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tabell</th>
+            <th>Kolumner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>quizzes</code></td>
+            <td>id (uuid, PK), code (text, unik), title (text), questions (jsonb), created_at</td>
+          </tr>
+          <tr>
+            <td><code>sessions</code> <span class="tag realtime">Realtime</span></td>
+            <td>id (uuid, PK), quiz_id (FK → quizzes), status (waiting / active / finished), current_question (int), created_at</td>
+          </tr>
+          <tr>
+            <td><code>players</code> <span class="tag realtime">Realtime</span></td>
+            <td>id (uuid, PK), session_id (FK → sessions), nickname (text), score (int), created_at</td>
+          </tr>
+          <tr>
+            <td><code>answers</code> <span class="tag realtime">Realtime</span></td>
+            <td>id (uuid, PK), player_id (FK → players), question_index (int), answer (text), correct (boolean), created_at</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Del 4: GitHub -->
+    <div class="section">
+      <span class="section-label">Del 4</span>
+      <h2>Skapa fil och pusha till GitHub</h2>
+      <p>Skapa en mapp i <code>github-repos</code> som heter <code>matte-kahoot</code> och lägg all kod där. Skicka sedan terminalkommandon för att pusha mappen till GitHub:</p>
+      <div class="terminal">
+        <span class="comment"># Navigera till mappen</span><br>
+        cd ~/github-repos/matte-kahoot<br><br>
+        <span class="comment"># Initiera git och koppla till GitHub</span><br>
+        git init<br>
+        git checkout -b main<br>
+        git remote add origin https://github.com/wyzrsolutions/test.git<br><br>
+        <span class="comment"># Committa och pusha</span><br>
+        git add .<br>
+        git commit -m "Add Matte Kahoot quiz app"<br>
+        git push origin main
+      </div>
+    </div>
+
+    <button class="copy-btn" onclick="">Kopiera prompt</button>
+  </div>
+</body>
+</html>
